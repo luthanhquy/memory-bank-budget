@@ -1,0 +1,14 @@
+name: taimma_p3
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - torch>=2.4
+      - timm>=1.0.9
+      - scikit-learn>=1.5
+      - scipy>=1.13
+      - pandas>=2.2
+      - pillow>=10
+      - matplotlib>=3.8

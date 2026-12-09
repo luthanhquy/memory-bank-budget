@@ -1,0 +1,15 @@
+# Data, caches and model checkpoints are not part of the repository
+cache/
+logs/
+results/ckpt/
+data/
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.parquet
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
